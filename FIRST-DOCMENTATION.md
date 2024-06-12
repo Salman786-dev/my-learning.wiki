@@ -7,7 +7,7 @@ MY PYTHON SELF TYPED NOTES
 A brief description of what this project does and who it's for
 
 
-## Authors
+* Authors
 
 - [@octokatherine](https://www.github.com/octokatherine)
 
@@ -17,13 +17,15 @@ I'm a DATA SCIENCE ENTHUSIAST
 
 
 
-## Lessons Learned
+`Lessons Learned`
+
 
 What did you learn while building this project? What challenges did you face and how did you overcome them?
 
 
-## Optimizations
+__ Optimizations
 
 What optimizations did you make in your code? E.g. refactors, performance improvements, accessibility
 
-### salman khan
+
+**salman khan**
